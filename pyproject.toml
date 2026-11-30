@@ -1,6 +1,6 @@
 [project]
 name = "py-stern-brocot-tree-search"
-version = "0.1.0"
+version = "0.1.1"
 description = "Locate the closest fraction to a real value with denominator at most a set limit."
 requires-python = ">=3.10"
 dependencies = []
